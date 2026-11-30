@@ -1,0 +1,107 @@
+{
+  "id": "1.2.3",
+  "version": "1.2.3",
+  "kicker": "What's new",
+  "title": "Slice theme, Screen elements, button shortcuts, animated covers",
+  "cards": [
+    {
+      "id": "card-1",
+      "title": "Slice theme",
+      "body": "*Slice* (Supporter Pack). A new theme of slanted, full-height slices, one per game. The focused slice opens wide with its hero art and logo.\n\nPick it in [MENU]*Settings > Visuals > Theme*. Its Theme Settings set how far the slices lean, or stand them upright, and also customize the look of the neighboring tiles."
+    },
+    {
+      "id": "card-2",
+      "title": "Screen elements",
+      "body": "*Screen elements*. Show or hide the catalog and accounts pickers, the clock, the battery and the button hints, and put each one in the corner you like.\n\nFind it in [MENU]*Settings > Visuals > Game grid > Screen elements*."
+    },
+    {
+      "id": "card-3",
+      "title": "Swap button shortcuts",
+      "body": "Pick the button for each grid shortcut. Picking a button another shortcut already uses swaps the two.\n\n*Swap bumpers and triggers* makes [LB] [RB] and [LT] [RT] trade places everywhere: tabs, first / last, the on-screen keyboard.\n\nShortcuts on [X] or [Y] work from the game grid only, when a game tile is focused. Inside menus and popups, [X] and [Y] keep doing what they show.\n\nFind it in [MENU]*Settings > General > Controller > Swap button shortcuts*."
+    },
+    {
+      "id": "card-4",
+      "title": "Animated covers",
+      "body": "*Animated covers* from SteamGridDB now show up in the artwork picker, marked Animated. Open the game menu, then Edit properties > Grid artwork > Change…\n\nOnly the focused tile animates, so the grid stays calm."
+    },
+    {
+      "id": "card-5",
+      "title": "Streamlined menus",
+      "body": "*Tags* have their own page in the game menu: Edit properties > Tags.\n\nSettings and the Tag Manager are grouped into sections, and long pages show a scrollbar so you can see where you are."
+    }
+  ],
+  "changelog": [
+    "New: *Slice* theme (Supporter Pack): slanted, full-height slices, one per game.",
+    "New: Arrange *screen elements* to your liking. Check it out in Settings > Visuals > Game grid > Screen elements.",
+    "New: Swap *button shortcuts*. Settings > General > Controller > Swap button shortcuts.",
+    "New: Support for *animated covers* from SteamGridDB. They animate only on the focused tile.",
+    "New: Streamlined menus, with a *Tags* page in the game menu and scrollbars on long pages.",
+    "Settings and the Tag Manager are grouped into sections.",
+    "While rearranging tabs, LB or RB alone moves the tab too.",
+    "The boot screen now waits until the controller is ready.",
+    "Fixed LB, RB, LT and RT not responding for a moment after boot, and LT and RT on controllers read through Raw Input.",
+    "Fixed the focus shortcut ignoring *Hide UI when unfocused*.",
+    "Fixed button presses still acting after Power Menu's actions : Shut down, Restart or Close Shift.",
+    "Fixed games with a blank Steam logo showing neither logo nor name.",
+    "Fixed the launch popup jumping while the game's details load.",
+    "Several other bug fixes, performance improvements, and UI polish."
+  ],
+  "translations": {
+    "fr": {
+      "What's new": "Quoi de neuf",
+      "Slice theme, Screen elements, button shortcuts, animated covers": "Thème Slice, éléments à l’écran, raccourcis des boutons, jaquettes animées",
+      "New: *Slice* theme (Supporter Pack): slanted, full-height slices, one per game.": "Nouveau : thème *Slice* (Supporter Pack) : des tranches inclinées sur toute la hauteur de l’écran, une par jeu.",
+      "New: Arrange *screen elements* to your liking. Check it out in Settings > Visuals > Game grid > Screen elements.": "Nouveau : dispose les *éléments à l’écran* comme tu veux. À découvrir dans Paramètres > Affichage > Grille de jeux > Éléments à l’écran.",
+      "New: Swap *button shortcuts*. Settings > General > Controller > Swap button shortcuts.": "Nouveau : intervertis les *raccourcis des boutons*. Paramètres > Général > Manette > Intervertir les raccourcis des boutons.",
+      "New: Support for *animated covers* from SteamGridDB. They animate only on the focused tile.": "Nouveau : prise en charge des *jaquettes animées* de SteamGridDB. Elles ne s’animent que sur la tuile sélectionnée.",
+      "New: Streamlined menus, with a *Tags* page in the game menu and scrollbars on long pages.": "Nouveau : menus épurés, avec une page *Tags* dans le menu du jeu et des barres de défilement sur les pages longues.",
+      "Settings and the Tag Manager are grouped into sections.": "Les Paramètres et la Gestion des tags sont regroupés en sections.",
+      "While rearranging tabs, LB or RB alone moves the tab too.": "Pendant la réorganisation des onglets, LB ou RB seul déplace aussi l’onglet.",
+      "The boot screen now waits until the controller is ready.": "L’écran de démarrage attend désormais que la manette soit prête.",
+      "Fixed LB, RB, LT and RT not responding for a moment after boot, and LT and RT on controllers read through Raw Input.": "Correction : LB, RB, LT et RT ne répondaient pas un instant après le démarrage, ni LT et RT sur les manettes lues via Raw Input.",
+      "Fixed the focus shortcut ignoring *Hide UI when unfocused*.": "Correction : le raccourci de focus ignorait *Masquer l’interface hors focus*.",
+      "Fixed button presses still acting after Power Menu's actions : Shut down, Restart or Close Shift.": "Correction : les boutons agissaient encore après les actions du menu d’alimentation : Éteindre, Redémarrer ou Fermer Shift.",
+      "Fixed games with a blank Steam logo showing neither logo nor name.": "Correction : les jeux au logo Steam vide n’affichaient ni logo ni nom.",
+      "Fixed the launch popup jumping while the game's details load.": "Correction : la fenêtre de lancement sautait pendant le chargement des détails du jeu.",
+      "Several other bug fixes, performance improvements, and UI polish.": "Plein d’autres correctifs, optimisations et finitions dans l’interface.",
+      "Slice theme": "Thème Slice",
+      "*Slice* (Supporter Pack). A new theme of slanted, full-height slices, one per game. The focused slice opens wide with its hero art and logo.\n\nPick it in [MENU]*Settings > Visuals > Theme*. Its Theme Settings set how far the slices lean, or stand them upright, and also customize the look of the neighboring tiles.": "*Slice* (Supporter Pack). Un nouveau thème de tranches inclinées sur toute la hauteur de l’écran, une par jeu. La tranche sélectionnée s’ouvre en grand avec son image de fond et son logo.\n\nChoisis-le dans [MENU]*Paramètres > Affichage > Thème*. Ses Réglages du thème règlent l’inclinaison des tranches, ou les mettent droites, et personnalisent aussi l’apparence des tuiles voisines.",
+      "Screen elements": "Éléments à l’écran",
+      "*Screen elements*. Show or hide the catalog and accounts pickers, the clock, the battery and the button hints, and put each one in the corner you like.\n\nFind it in [MENU]*Settings > Visuals > Game grid > Screen elements*.": "*Éléments à l’écran*. Affiche ou masque les sélecteurs de catalogue et de comptes, l’horloge, la batterie et les aides des boutons, et place chacun dans le coin de ton choix.\n\nÀ retrouver dans [MENU]*Paramètres > Affichage > Grille de jeux > Éléments à l’écran*.",
+      "Swap button shortcuts": "Intervertir les raccourcis des boutons",
+      "Pick the button for each grid shortcut. Picking a button another shortcut already uses swaps the two.\n\n*Swap bumpers and triggers* makes [LB] [RB] and [LT] [RT] trade places everywhere: tabs, first / last, the on-screen keyboard.\n\nShortcuts on [X] or [Y] work from the game grid only, when a game tile is focused. Inside menus and popups, [X] and [Y] keep doing what they show.\n\nFind it in [MENU]*Settings > General > Controller > Swap button shortcuts*.": "Choisis le bouton de chaque raccourci de la grille. Choisir un bouton déjà pris par un autre raccourci intervertit les deux.\n\n*Inverser gâchettes hautes et basses* échange [LB] [RB] et [LT] [RT] partout : onglets, premier / dernier, clavier à l’écran.\n\nLes raccourcis sur [X] ou [Y] ne fonctionnent que depuis la grille, quand une tuile de jeu est sélectionnée. Dans les menus et les fenêtres, [X] et [Y] font toujours ce qui y est indiqué.\n\nÀ retrouver dans [MENU]*Paramètres > Général > Manette > Intervertir les raccourcis des boutons*.",
+      "Animated covers": "Jaquettes animées",
+      "*Animated covers* from SteamGridDB now show up in the artwork picker, marked Animated. Open the game menu, then Edit properties > Grid artwork > Change…\n\nOnly the focused tile animates, so the grid stays calm.": "Les *jaquettes animées* de SteamGridDB apparaissent maintenant dans le sélecteur d’illustrations, marquées Animé. Ouvre le menu du jeu, puis Modifier les propriétés > Artwork de la grille > Changer…\n\nSeule la tuile sélectionnée s’anime, la grille reste calme.",
+      "Streamlined menus": "Menus épurés",
+      "*Tags* have their own page in the game menu: Edit properties > Tags.\n\nSettings and the Tag Manager are grouped into sections, and long pages show a scrollbar so you can see where you are.": "Les *Tags* ont leur propre page dans le menu du jeu : Modifier les propriétés > Tags.\n\nLes Paramètres et la Gestion des tags sont regroupés en sections, et les pages longues affichent une barre de défilement pour savoir où tu en es."
+    },
+    "id": {
+      "What's new": "Yang baru",
+      "Slice theme, Screen elements, button shortcuts, animated covers": "Tema Slice, elemen layar, tombol shortcut, cover animasi",
+      "New: *Slice* theme (Supporter Pack): slanted, full-height slices, one per game.": "Baru: tema *Slice* (Supporter Pack): irisan miring setinggi layar, satu per game.",
+      "New: Arrange *screen elements* to your liking. Check it out in Settings > Visuals > Game grid > Screen elements.": "Baru: atur *elemen layar* sesuai selera.",
+      "New: Swap *button shortcuts*. Settings > General > Controller > Swap button shortcuts.": "Baru: tukar *tombol shortcut*.",
+      "New: Support for *animated covers* from SteamGridDB. They animate only on the focused tile.": "Baru: dukungan *cover animasi* dari SteamGridDB. Hanya beranimasi di tile yang difokus.",
+      "New: Streamlined menus, with a *Tags* page in the game menu and scrollbars on long pages.": "Baru: menu lebih ringkas, dengan halaman *Tag* di menu game dan scrollbar di halaman panjang.",
+      "Settings and the Tag Manager are grouped into sections.": "Pengaturan dan Tag Manager dikelompokkan per bagian.",
+      "While rearranging tabs, LB or RB alone moves the tab too.": "Saat mengatur urutan tab, LB atau RB saja juga menggeser tab.",
+      "The boot screen now waits until the controller is ready.": "Layar boot menunggu sampai controller siap.",
+      "Fixed LB, RB, LT and RT not responding for a moment after boot, and LT and RT on controllers read through Raw Input.": "Diperbaiki: LB, RB, LT, dan RT tidak merespons sesaat setelah boot, serta LT dan RT di controller yang dibaca lewat Raw Input.",
+      "Fixed the focus shortcut ignoring *Hide UI when unfocused*.": "Diperbaiki: shortcut fokus mengabaikan *Sembunyikan UI saat nggak fokus*.",
+      "Fixed button presses still acting after Power Menu's actions : Shut down, Restart or Close Shift.": "Diperbaiki: tombol masih bekerja setelah Shutdown, Restart, atau Tutup Shift, dan A yang ditahan saat menutup dialog ikut menekan layar di belakangnya.",
+      "Fixed games with a blank Steam logo showing neither logo nor name.": "Diperbaiki: game dengan logo Steam kosong tidak menampilkan logo maupun nama.",
+      "Fixed the launch popup jumping while the game's details load.": "Diperbaiki: popup launch melompat saat detail game dimuat.",
+      "Several other bug fixes, performance improvements, and UI polish.": "Beberapa perbaikan bug lain, peningkatan performa, dan polesan UI.",
+      "Slice theme": "Tema Slice",
+      "*Slice* (Supporter Pack). A new theme of slanted, full-height slices, one per game. The focused slice opens wide with its hero art and logo.\n\nPick it in [MENU]*Settings > Visuals > Theme*. Its Theme Settings set how far the slices lean, or stand them upright, and also customize the look of the neighboring tiles.": "*Slice* (Supporter Pack). Tema baru berupa irisan miring setinggi layar, satu per game. Irisan yang difokus melebar dengan hero art dan logonya.\n\nPilih di [MENU]*Pengaturan > Tampilan > Tema*. Pengaturan Tema-nya mengatur seberapa miring irisannya, atau membuatnya tegak, sekaligus mengatur tampilan tile di sebelahnya.",
+      "Screen elements": "Elemen layar",
+      "*Screen elements*. Show or hide the catalog and accounts pickers, the clock, the battery and the button hints, and put each one in the corner you like.\n\nFind it in [MENU]*Settings > Visuals > Game grid > Screen elements*.": "*Elemen layar*. Tampilkan atau sembunyikan pemilih katalog dan akun, jam, baterai, dan petunjuk tombol, lalu taruh masing-masing di sudut yang kamu suka.\n\nAda di [MENU]*Pengaturan > Tampilan > Grid game > Elemen layar*.",
+      "Swap button shortcuts": "Tukar tombol shortcut",
+      "Pick the button for each grid shortcut. Picking a button another shortcut already uses swaps the two.\n\n*Swap bumpers and triggers* makes [LB] [RB] and [LT] [RT] trade places everywhere: tabs, first / last, the on-screen keyboard.\n\nShortcuts on [X] or [Y] work from the game grid only, when a game tile is focused. Inside menus and popups, [X] and [Y] keep doing what they show.\n\nFind it in [MENU]*Settings > General > Controller > Swap button shortcuts*.": "Pilih tombol untuk tiap shortcut di grid. Memilih tombol yang sudah dipakai shortcut lain akan menukar keduanya.\n\n*Tukar bumper dan trigger* membuat [LB] [RB] dan [LT] [RT] bertukar tempat di mana saja: tab, pertama / terakhir, keyboard layar.\n\nShortcut di [X] atau [Y] hanya jalan dari grid game, saat fokus ada di tile game. Di dalam menu dan popup, [X] dan [Y] tetap menjalankan apa yang ditampilkan di sana.\n\nAda di [MENU]*Pengaturan > Umum > Controller > Pengaturan tombol shortcut*.",
+      "Animated covers": "Cover animasi",
+      "*Animated covers* from SteamGridDB now show up in the artwork picker, marked Animated. Open the game menu, then Edit properties > Grid artwork > Change…\n\nOnly the focused tile animates, so the grid stays calm.": "*Cover animasi* dari SteamGridDB sekarang muncul di pemilih artwork, ditandai Animasi. Buka menu game, lalu Edit properti > Artwork grid > Ganti…\n\nHanya tile yang difokus yang beranimasi, jadi grid tetap tenang.",
+      "Streamlined menus": "Menu lebih ringkas",
+      "*Tags* have their own page in the game menu: Edit properties > Tags.\n\nSettings and the Tag Manager are grouped into sections, and long pages show a scrollbar so you can see where you are.": "*Tag* punya halaman sendiri di menu game: Edit properti > Tag.\n\nPengaturan dan Tag Manager dikelompokkan per bagian, dan halaman panjang menampilkan scrollbar supaya kamu tahu posisimu."
+    }
+  }
+}
