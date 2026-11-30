@@ -1,6 +1,18 @@
 {
   "versions": [
     {
+      "version": "1.2.3",
+      "title": "Slice theme, Screen elements, button shortcuts, animated covers",
+      "translations": {
+        "fr": {
+          "Slice theme, Screen elements, button shortcuts, animated covers": "Thème Slice, éléments à l’écran, raccourcis des boutons, jaquettes animées"
+        },
+        "id": {
+          "Slice theme, Screen elements, button shortcuts, animated covers": "Tema Slice, elemen layar, tombol shortcut, cover animasi"
+        }
+      }
+    },
+    {
       "version": "1.2.2",
       "title": "Tag icons, tab arranging, Switch 2 emulators",
       "translations": {
