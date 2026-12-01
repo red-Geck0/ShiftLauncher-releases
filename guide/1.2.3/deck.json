@@ -7,12 +7,18 @@
     {
       "id": "card-1",
       "title": "Slice theme",
-      "body": "*Slice* (Supporter Pack). A new theme of slanted, full-height slices, one per game. The focused slice opens wide with its hero art and logo.\n\nPick it in [MENU]*Settings > Visuals > Theme*. Its Theme Settings set how far the slices lean, or stand them upright, and also customize the look of the neighboring tiles."
+      "body": "*Slice* (Supporter Pack). A new theme of slanted, full-height slices, one per game. The focused slice opens wide with its hero art and logo.\n\nPick it in [MENU]*Settings > Visuals > Theme*. Its Theme Settings set how far the slices lean, or stand them upright, and also customize the look of the neighboring tiles.",
+      "art": {
+        "image": "slice-neighbour-tiles.webp"
+      }
     },
     {
       "id": "card-2",
       "title": "Screen elements",
-      "body": "*Screen elements*. Show or hide the catalog and accounts pickers, the clock, the battery and the button hints, and put each one in the corner you like.\n\nFind it in [MENU]*Settings > Visuals > Game grid > Screen elements*."
+      "body": "*Screen elements*. Show or hide the catalog and accounts pickers, the clock, the battery and the button hints, and put each one in the corner you like.\n\nFind it in [MENU]*Settings > Visuals > Game grid > Screen elements*.",
+      "art": {
+        "image": "screen-elements.webp"
+      }
     },
     {
       "id": "card-3",
@@ -22,7 +28,19 @@
     {
       "id": "card-4",
       "title": "Animated covers",
-      "body": "*Animated covers* from SteamGridDB now show up in the artwork picker, marked Animated. Open the game menu, then Edit properties > Grid artwork > Change…\n\nOnly the focused tile animates, so the grid stays calm."
+      "body": "*Animated covers* from SteamGridDB now show up in the artwork picker, marked Animated. Open the game menu, then Edit properties > Grid artwork > Change…\n\nOnly the focused tile animates, so the grid stays calm.",
+      "art": {
+        "images": [
+          {
+            "image": "animated-covers.webp",
+            "label": "Focused tile"
+          },
+          {
+            "image": "animated-covers-picker.webp",
+            "label": "Artwork picker"
+          }
+        ]
+      }
     },
     {
       "id": "card-5",
