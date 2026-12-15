@@ -1,0 +1,71 @@
+{
+  "id": "1.2.4",
+  "version": "1.2.4",
+  "kicker": "What's new",
+  "title": "Game music, menu themes, Epic game detection fix",
+  "cards": [
+    {
+      "id": "card-1",
+      "title": "Game music",
+      "body": "Each game can play its own soundtrack while it is focused. More about this version is coming soon."
+    }
+  ],
+  "changelog": [
+    "New: *Game music* (Supporter Pack): pick a music folder and each game plays its own soundtrack while it is focused. Settings > General > Game music.",
+    "New: *Screensaver music*: when idle, music plays from a random game that has a track, along with its artwork. Track length can be the whole track, 60 or 30 seconds.",
+    "New: *Carbon* menu theme, with flat, full-screen menus. Settings > Visuals > Menu theme.",
+    "New: Settings now has a *Refresh library* button, and Shift also checks for installed or removed games periodically, not just at boot.",
+    "New: *Feedback* page in Settings > Info, with Report a bug on GitHub and *Export Logs*.",
+    "Your custom background now joins the artwork shuffle when idle, and *Hide game's logo when idle* no longer depends on *Shuffle artworks*.",
+    "Epic discounts now come from the store's sale list.",
+    "Grid animations pause while a menu is open, which saves a lot of GPU on handhelds.",
+    "Fixed Epic games not being detected with the new Epic Games Launcher.",
+    "Fixed Epic free games missing from the Promos tab.",
+    "Fixed the A button from the Xbox shell activating the focused row when coming back to Shift.",
+    "Fixed Installed flashing for a moment when switching catalogs.",
+    "Fixed the artwork shaking when the launch popup closes.",
+    "Several other bug fixes, performance improvements, and UI polish."
+  ],
+  "translations": {
+    "fr": {
+      "What's new": "Quoi de neuf",
+      "Game music, menu themes, Epic game detection fix": "Musique de jeu, thèmes de menus, correctif de détection des jeux Epic",
+      "New: *Game music* (Supporter Pack): pick a music folder and each game plays its own soundtrack while it is focused. Settings > General > Game music.": "Nouveau : *Musique de jeu* (Supporter Pack) : choisis un dossier de musique et chaque jeu joue sa propre bande-son quand il est sélectionné. Paramètres > Général > Musique de jeu.",
+      "New: *Screensaver music*: when idle, music plays from a random game that has a track, along with its artwork. Track length can be the whole track, 60 or 30 seconds.": "Nouveau : *Musique d’écran de veille* : en cas d’inactivité, la musique d’un jeu au hasard qui a une piste est jouée, avec son artwork. La durée peut être la piste entière, 60 ou 30 secondes.",
+      "New: *Carbon* menu theme, with flat, full-screen menus. Settings > Visuals > Menu theme.": "Nouveau : thème de menu *Carbon*, avec des menus plats en plein écran. Paramètres > Affichage > Thème des menus.",
+      "New: Settings now has a *Refresh library* button, and Shift also checks for installed or removed games periodically, not just at boot.": "Nouveau : les Paramètres ont un bouton *Actualiser la bibliothèque*, et Shift vérifie aussi régulièrement les jeux installés ou supprimés, pas seulement au démarrage.",
+      "New: *Feedback* page in Settings > Info, with Report a bug on GitHub and *Export Logs*.": "Nouveau : page *Avis* dans Paramètres > Infos, avec Signaler un bug sur GitHub et *Exporter les logs*.",
+      "Your custom background now joins the artwork shuffle when idle, and *Hide game's logo when idle* no longer depends on *Shuffle artworks*.": "Ton arrière-plan personnalisé rejoint désormais le mélange des artworks en cas d’inactivité, et *Masquer le logo du jeu en cas d’inactivité* ne dépend plus de *Mélanger les artworks*.",
+      "Epic discounts now come from the store's sale list.": "Les promotions Epic viennent désormais de la liste des soldes de la boutique.",
+      "Grid animations pause while a menu is open, which saves a lot of GPU on handhelds.": "Les animations de la grille se mettent en pause quand un menu est ouvert, ce qui économise beaucoup de GPU sur les consoles portables.",
+      "Fixed Epic games not being detected with the new Epic Games Launcher.": "Correction : les jeux Epic n’étaient pas détectés avec le nouvel Epic Games Launcher.",
+      "Fixed Epic free games missing from the Promos tab.": "Correction : les jeux gratuits Epic manquaient dans l’onglet Promos.",
+      "Fixed the A button from the Xbox shell activating the focused row when coming back to Shift.": "Correction : le bouton A venant du shell Xbox activait la ligne sélectionnée au retour dans Shift.",
+      "Fixed Installed flashing for a moment when switching catalogs.": "Correction : Installés apparaissait un instant lors du changement de catalogue.",
+      "Fixed the artwork shaking when the launch popup closes.": "Correction : l’artwork tremblait à la fermeture de la fenêtre de lancement.",
+      "Several other bug fixes, performance improvements, and UI polish.": "Plein d’autres correctifs, optimisations et finitions dans l’interface.",
+      "Game music": "Musique de jeu",
+      "Each game can play its own soundtrack while it is focused. More about this version is coming soon.": "Chaque jeu peut jouer sa propre bande-son quand il est sélectionné. Plus de détails sur cette version bientôt."
+    },
+    "id": {
+      "What's new": "Yang baru",
+      "Game music, menu themes, Epic game detection fix": "Musik game, tema menu, perbaikan deteksi game Epic",
+      "New: *Game music* (Supporter Pack): pick a music folder and each game plays its own soundtrack while it is focused. Settings > General > Game music.": "Baru: *Musik game* (Supporter Pack): pilih folder musik dan tiap game memutar soundtrack-nya sendiri saat disorot. Settings > Umum > Musik game.",
+      "New: *Screensaver music*: when idle, music plays from a random game that has a track, along with its artwork. Track length can be the whole track, 60 or 30 seconds.": "Baru: *Musik screensaver*: saat idle, musik diputar dari game acak yang punya lagu, lengkap dengan artwork-nya. Durasinya bisa lagu utuh, 60 atau 30 detik.",
+      "New: *Carbon* menu theme, with flat, full-screen menus. Settings > Visuals > Menu theme.": "Baru: tema menu *Carbon*, dengan menu datar layar penuh. Settings > Tampilan > Tema menu.",
+      "New: Settings now has a *Refresh library* button, and Shift also checks for installed or removed games periodically, not just at boot.": "Baru: Settings kini punya tombol *Refresh library*, dan Shift juga memeriksa game yang dipasang atau dihapus secara berkala, tidak hanya saat boot.",
+      "New: *Feedback* page in Settings > Info, with Report a bug on GitHub and *Export Logs*.": "Baru: halaman *Feedback* di Settings > Info, dengan Laporkan bug di GitHub dan *Export Logs*.",
+      "Your custom background now joins the artwork shuffle when idle, and *Hide game's logo when idle* no longer depends on *Shuffle artworks*.": "Background custom kini ikut diacak bersama artwork saat idle, dan *Sembunyikan logo game saat idle* tidak lagi bergantung pada *Acak artwork*.",
+      "Epic discounts now come from the store's sale list.": "Diskon Epic kini diambil dari daftar sale toko.",
+      "Grid animations pause while a menu is open, which saves a lot of GPU on handhelds.": "Animasi grid berhenti selama menu terbuka, sehingga GPU jauh lebih hemat di handheld.",
+      "Fixed Epic games not being detected with the new Epic Games Launcher.": "Perbaikan: game Epic tidak terdeteksi di Epic Games Launcher yang baru.",
+      "Fixed Epic free games missing from the Promos tab.": "Perbaikan: game gratis Epic hilang dari tab Promos.",
+      "Fixed the A button from the Xbox shell activating the focused row when coming back to Shift.": "Perbaikan: tombol A dari shell Xbox memicu baris yang sedang disorot saat kembali ke Shift.",
+      "Fixed Installed flashing for a moment when switching catalogs.": "Perbaikan: Installed muncul sekilas saat pindah katalog.",
+      "Fixed the artwork shaking when the launch popup closes.": "Perbaikan: artwork goyang saat launch popup ditutup.",
+      "Several other bug fixes, performance improvements, and UI polish.": "Berbagai perbaikan bug, peningkatan performa, dan penyempurnaan UI lainnya.",
+      "Game music": "Musik game",
+      "Each game can play its own soundtrack while it is focused. More about this version is coming soon.": "Tiap game bisa memutar soundtrack-nya sendiri saat disorot. Info lengkap versi ini menyusul."
+    }
+  }
+}
