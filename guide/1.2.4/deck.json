@@ -7,17 +7,53 @@
     {
       "id": "card-1",
       "title": "Carbon menu theme",
-      "body": "*Carbon* gives the menus a new look: flat, full-screen pages for Settings and the game menu, with a side panel that shows where you are and what each button does.\n\nThe launch popup, the pickers and the notifications follow the same style. Your grid theme stays as it is.\n\nSwitch it in [MENU]*Settings > Visuals > Menu theme*. Default brings the old look back."
+      "body": "*Carbon* gives the menus a new look: flat, full-screen pages for Settings and the game menu, with a side panel that shows where you are and what each button does.\n\nThe launch popup, the pickers and the notifications follow the same style. Your grid theme stays as it is.\n\nSwitch it in [MENU]*Settings > Visuals > Menu theme*. Default brings the old look back.",
+      "art": {
+        "images": [
+          {
+            "image": "card-1-before.webp",
+            "label": "Before"
+          },
+          {
+            "image": "card-1-after.webp",
+            "label": "After"
+          }
+        ]
+      }
     },
     {
       "id": "card-2",
       "title": "Game music",
-      "body": "*Game music* (Supporter Pack). Each game plays its own soundtrack while it is focused. Shift matches files and folders by the game's title, like \"Hades.mp3\" or an \"Elden Ring\" folder. To pick a file yourself, open the game menu, then Edit properties > Music.\n\n*Screensaver music* takes over when Shift is idle: music from random games in your library, with their artwork. Each one plays for 30 seconds, 60 seconds or the whole track.\n\nSet both up in [MENU]*Settings > General > Game music folder*."
+      "body": "*Game music* (Supporter Pack). Each game plays its own soundtrack while it is focused. Shift matches files and folders by the game's title, like \"Hades.mp3\" or an \"Elden Ring\" folder. To pick a file yourself, open the game menu, then Edit properties > Music.\n\n*Screensaver music* takes over when Shift is idle: music from random games in your library, with their artwork. Each one plays for 30 seconds, 60 seconds or the whole track.\n\nSet both up in [MENU]*Settings > General > Game music folder*.",
+      "art": {
+        "images": [
+          {
+            "image": "card-2-before.webp",
+            "label": "Before"
+          },
+          {
+            "image": "card-2-after.webp",
+            "label": "After"
+          }
+        ]
+      }
     },
     {
       "id": "card-3",
       "title": "Library refresh and feedback",
-      "body": "Games you install or remove while Shift is open now show up on their own, including those from the new *Epic Games Launcher*. To check right away, use [MENU]*Settings > Library > Refresh library*.\n\nSomething broken? [MENU]*Settings > Info > Feedback* now has Report a bug on GitHub, and *Export Logs*, which saves the app logs and your PC's specs as one zip in Downloads. Attach it to your report: it shows what happened on your device."
+      "body": "Games you install or remove while Shift is open now show up on their own, including those from the new *Epic Games Launcher*. To check right away, use [MENU]*Settings > Library > Refresh library*.\n\nSomething broken? [MENU]*Settings > Info > Feedback* now has Report a bug on GitHub, and *Export Logs*, which saves the app logs and your PC's specs as one zip in Downloads. Attach it to your report: it shows what happened on your device.",
+      "art": {
+        "images": [
+          {
+            "image": "card-3-before.webp",
+            "label": "Before"
+          },
+          {
+            "image": "card-3-after.webp",
+            "label": "After"
+          }
+        ]
+      }
     }
   ],
   "changelog": [
@@ -79,11 +115,11 @@
       "Fixed the artwork shaking when the launch popup closes.": "Perbaikan: artwork goyang saat launch popup ditutup.",
       "Several other bug fixes, performance improvements, and UI polish.": "Berbagai perbaikan bug, peningkatan performa, dan penyempurnaan UI lainnya.",
       "Carbon menu theme": "Tema menu Carbon",
-      "*Carbon* gives the menus a new look: flat, full-screen pages for Settings and the game menu, with a side panel that shows where you are and what each button does.\n\nThe launch popup, the pickers and the notifications follow the same style. Your grid theme stays as it is.\n\nSwitch it in [MENU]*Settings > Visuals > Menu theme*. Default brings the old look back.": "*Carbon* memberi menu tampilan baru: halaman datar layar penuh untuk Pengaturan dan menu game, dengan panel samping yang menunjukkan posisimu dan fungsi tiap tombol.\n\nLaunch popup, picker, dan notifikasi ikut gaya yang sama. Tema grid kamu tidak berubah.\n\nGanti di [MENU]*Pengaturan > Tampilan > Tema menu*. Default mengembalikan tampilan lama.",
+      "*Carbon* gives the menus a new look: flat, full-screen pages for Settings and the game menu, with a side panel that shows where you are and what each button does.\n\nThe launch popup, the pickers and the notifications follow the same style. Your grid theme stays as it is.\n\nSwitch it in [MENU]*Settings > Visuals > Menu theme*. Default brings the old look back.": "Tema *Carbon* memberi menu tampilan baru: halaman datar layar penuh untuk Pengaturan dan menu game, dengan panel samping yang menunjukkan posisimu dan fungsi tiap tombol.\n\nLaunch popup, picker, dan notifikasi ikut gaya yang sama. Tema grid kamu tidak berubah.\n\nGanti di [MENU]*Pengaturan > Tampilan > Tema menu*. Default mengembalikan tampilan lama.",
       "Game music": "Musik game",
       "*Game music* (Supporter Pack). Each game plays its own soundtrack while it is focused. Shift matches files and folders by the game's title, like \"Hades.mp3\" or an \"Elden Ring\" folder. To pick a file yourself, open the game menu, then Edit properties > Music.\n\n*Screensaver music* takes over when Shift is idle: music from random games in your library, with their artwork. Each one plays for 30 seconds, 60 seconds or the whole track.\n\nSet both up in [MENU]*Settings > General > Game music folder*.": "*Musik game* (Supporter Pack). Tiap game memutar soundtrack-nya sendiri saat disorot. Shift mencocokkan file dan folder dari judul game, misalnya \"Hades.mp3\" atau folder \"Elden Ring\". Mau pilih file sendiri? Buka menu game, lalu Edit properti > Musik.\n\n*Musik screensaver* mengambil alih saat Shift idle: musik dari game acak di library kamu, lengkap dengan artwork-nya. Tiap game diputar 30 detik, 60 detik, atau sampai habis.\n\nAtur keduanya di [MENU]*Pengaturan > Umum > Folder musik game*.",
       "Library refresh and feedback": "Refresh library dan feedback",
-      "Games you install or remove while Shift is open now show up on their own, including those from the new *Epic Games Launcher*. To check right away, use [MENU]*Settings > Library > Refresh library*.\n\nSomething broken? [MENU]*Settings > Info > Feedback* now has Report a bug on GitHub, and *Export Logs*, which saves the app logs and your PC's specs as one zip in Downloads. Attach it to your report: it shows what happened on your device.": "Game yang dipasang atau dihapus selagi Shift terbuka sekarang muncul sendiri, termasuk dari *Epic Games Launcher* yang baru. Mau langsung cek? Pakai [MENU]*Pengaturan > Library > Segarkan library*.\n\nAda yang rusak? [MENU]*Pengaturan > Info > Feedback* sekarang punya Laporkan bug di GitHub, dan *Export Logs* yang menyimpan log app dan spek PC kamu jadi satu zip di Downloads. Lampirkan di laporanmu: isinya menunjukkan apa yang terjadi di perangkatmu."
+      "Games you install or remove while Shift is open now show up on their own, including those from the new *Epic Games Launcher*. To check right away, use [MENU]*Settings > Library > Refresh library*.\n\nSomething broken? [MENU]*Settings > Info > Feedback* now has Report a bug on GitHub, and *Export Logs*, which saves the app logs and your PC's specs as one zip in Downloads. Attach it to your report: it shows what happened on your device.": "Game yang di atau dihapus selagi Shift terbuka sekarang muncul sendiri, termasuk dari *Epic Games Launcher* versi terbaru. Mau langsung cek? Pakai [MENU]*Pengaturan > Library > Refresh library*.\n\nAda yang malah jadi kacau? [MENU]*Pengaturan > Info > Feedback* sekarang punya Laporkan bug di GitHub, dan *Export Logs* yang menyimpan log app dan spek PC kamu jadi satu zip di Downloads. Lampirkan di laporanmu: isinya menunjukkan apa yang terjadi di perangkatmu."
     }
   }
 }
