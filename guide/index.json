@@ -1,6 +1,18 @@
 {
   "versions": [
     {
+      "version": "1.2.4",
+      "title": "Game music, menu themes, Epic game detection fix",
+      "translations": {
+        "fr": {
+          "Game music, menu themes, Epic game detection fix": "Musique de jeu, thèmes de menus, correctif de détection des jeux Epic"
+        },
+        "id": {
+          "Game music, menu themes, Epic game detection fix": "Musik game, tema menu, perbaikan deteksi game Epic"
+        }
+      }
+    },
+    {
       "version": "1.2.3",
       "title": "Slice theme, Screen elements, button shortcuts, animated covers",
       "translations": {
