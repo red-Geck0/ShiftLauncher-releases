@@ -2,13 +2,13 @@
   "versions": [
     {
       "version": "1.2.4",
-      "title": "Game music, menu themes, Epic game detection fix",
+      "title": "Menu themes, game music, Epic game detection fix",
       "translations": {
         "fr": {
-          "Game music, menu themes, Epic game detection fix": "Musique de jeu, thèmes de menus, correctif de détection des jeux Epic"
+          "Menu themes, game music, Epic game detection fix": "Thèmes de menus, musique de jeu, correctif de détection des jeux Epic"
         },
         "id": {
-          "Game music, menu themes, Epic game detection fix": "Musik game, tema menu, perbaikan deteksi game Epic"
+          "Menu themes, game music, Epic game detection fix": "Tema menu, musik game, perbaikan deteksi game Epic"
         }
       }
     },
