@@ -2,18 +2,28 @@
   "id": "1.2.4",
   "version": "1.2.4",
   "kicker": "What's new",
-  "title": "Game music, menu themes, Epic game detection fix",
+  "title": "Menu themes, game music, Epic game detection fix",
   "cards": [
     {
       "id": "card-1",
+      "title": "Carbon menu theme",
+      "body": "*Carbon* gives the menus a new look: flat, full-screen pages for Settings and the game menu, with a side panel that shows where you are and what each button does.\n\nThe launch popup, the pickers and the notifications follow the same style. Your grid theme stays as it is.\n\nSwitch it in [MENU]*Settings > Visuals > Menu theme*. Default brings the old look back."
+    },
+    {
+      "id": "card-2",
       "title": "Game music",
-      "body": "Each game can play its own soundtrack while it is focused. More about this version is coming soon."
+      "body": "*Game music* (Supporter Pack). Each game plays its own soundtrack while it is focused. Shift matches files and folders by the game's title, like \"Hades.mp3\" or an \"Elden Ring\" folder. To pick a file yourself, open the game menu, then Edit properties > Music.\n\n*Screensaver music* takes over when Shift is idle: music from random games in your library, with their artwork. Each one plays for 30 seconds, 60 seconds or the whole track.\n\nSet both up in [MENU]*Settings > General > Game music folder*."
+    },
+    {
+      "id": "card-3",
+      "title": "Library refresh and feedback",
+      "body": "Games you install or remove while Shift is open now show up on their own, including those from the new *Epic Games Launcher*. To check right away, use [MENU]*Settings > Library > Refresh library*.\n\nSomething broken? [MENU]*Settings > Info > Feedback* now has Report a bug on GitHub, and *Export Logs*, which saves the app logs and your PC's specs as one zip in Downloads. Attach it to your report: it shows what happened on your device."
     }
   ],
   "changelog": [
+    "New: *Carbon* menu theme, with flat, full-screen menus. Settings > Visuals > Menu theme.",
     "New: *Game music* (Supporter Pack): pick a music folder and each game plays its own soundtrack while it is focused. Settings > General > Game music.",
     "New: *Screensaver music*: when idle, music plays from a random game that has a track, along with its artwork. Track length can be the whole track, 60 or 30 seconds.",
-    "New: *Carbon* menu theme, with flat, full-screen menus. Settings > Visuals > Menu theme.",
     "New: Settings now has a *Refresh library* button, and Shift also checks for installed or removed games periodically, not just at boot.",
     "New: *Feedback* page in Settings > Info, with Report a bug on GitHub and *Export Logs*.",
     "Your custom background now joins the artwork shuffle when idle, and *Hide game's logo when idle* no longer depends on *Shuffle artworks*.",
@@ -29,7 +39,7 @@
   "translations": {
     "fr": {
       "What's new": "Quoi de neuf",
-      "Game music, menu themes, Epic game detection fix": "Musique de jeu, thèmes de menus, correctif de détection des jeux Epic",
+      "Menu themes, game music, Epic game detection fix": "Thèmes de menus, musique de jeu, correctif de détection des jeux Epic",
       "New: *Game music* (Supporter Pack): pick a music folder and each game plays its own soundtrack while it is focused. Settings > General > Game music.": "Nouveau : *Musique de jeu* (Supporter Pack) : choisis un dossier de musique et chaque jeu joue sa propre bande-son quand il est sélectionné. Paramètres > Général > Musique de jeu.",
       "New: *Screensaver music*: when idle, music plays from a random game that has a track, along with its artwork. Track length can be the whole track, 60 or 30 seconds.": "Nouveau : *Musique d’écran de veille* : en cas d’inactivité, la musique d’un jeu au hasard qui a une piste est jouée, avec son artwork. La durée peut être la piste entière, 60 ou 30 secondes.",
       "New: *Carbon* menu theme, with flat, full-screen menus. Settings > Visuals > Menu theme.": "Nouveau : thème de menu *Carbon*, avec des menus plats en plein écran. Paramètres > Affichage > Thème des menus.",
@@ -44,12 +54,16 @@
       "Fixed Installed flashing for a moment when switching catalogs.": "Correction : Installés apparaissait un instant lors du changement de catalogue.",
       "Fixed the artwork shaking when the launch popup closes.": "Correction : l’artwork tremblait à la fermeture de la fenêtre de lancement.",
       "Several other bug fixes, performance improvements, and UI polish.": "Plein d’autres correctifs, optimisations et finitions dans l’interface.",
-      "Game music": "Musique de jeu",
-      "Each game can play its own soundtrack while it is focused. More about this version is coming soon.": "Chaque jeu peut jouer sa propre bande-son quand il est sélectionné. Plus de détails sur cette version bientôt."
+      "Carbon menu theme": "Thème des menus Carbon",
+      "*Carbon* gives the menus a new look: flat, full-screen pages for Settings and the game menu, with a side panel that shows where you are and what each button does.\n\nThe launch popup, the pickers and the notifications follow the same style. Your grid theme stays as it is.\n\nSwitch it in [MENU]*Settings > Visuals > Menu theme*. Default brings the old look back.": "*Carbon* donne un nouveau look aux menus : des pages plates en plein écran pour les Paramètres et le menu du jeu, avec un panneau latéral qui montre où tu es et ce que fait chaque bouton.\n\nLa fenêtre de lancement, les sélecteurs et les notifications suivent le même style. Le thème de ta grille ne change pas.\n\nÀ changer dans [MENU]*Paramètres > Affichage > Thème des menus*. Défaut remet l’ancien look.",
+      "Game music": "Musique du jeu",
+      "*Game music* (Supporter Pack). Each game plays its own soundtrack while it is focused. Shift matches files and folders by the game's title, like \"Hades.mp3\" or an \"Elden Ring\" folder. To pick a file yourself, open the game menu, then Edit properties > Music.\n\n*Screensaver music* takes over when Shift is idle: music from random games in your library, with their artwork. Each one plays for 30 seconds, 60 seconds or the whole track.\n\nSet both up in [MENU]*Settings > General > Game music folder*.": "*Musique du jeu* (Supporter Pack). Chaque jeu joue sa propre bande-son quand il est sélectionné. Shift associe les fichiers et les dossiers d’après le titre du jeu, comme « Hades.mp3 » ou un dossier « Elden Ring ». Pour choisir un fichier toi-même, ouvre le menu du jeu, puis Modifier les propriétés > Musique.\n\n*Musique de l’économiseur d’écran* prend le relais quand Shift est inactif : la musique de jeux au hasard de ta bibliothèque, avec leurs artworks. Chacun joue 30 secondes, 60 secondes ou la piste entière.\n\nLes deux se règlent dans [MENU]*Paramètres > Général > Dossier de musique des jeux*.",
+      "Library refresh and feedback": "Bibliothèque à jour et avis",
+      "Games you install or remove while Shift is open now show up on their own, including those from the new *Epic Games Launcher*. To check right away, use [MENU]*Settings > Library > Refresh library*.\n\nSomething broken? [MENU]*Settings > Info > Feedback* now has Report a bug on GitHub, and *Export Logs*, which saves the app logs and your PC's specs as one zip in Downloads. Attach it to your report: it shows what happened on your device.": "Les jeux installés ou supprimés pendant que Shift est ouvert apparaissent maintenant tout seuls, y compris ceux du nouvel *Epic Games Launcher*. Pour vérifier tout de suite, utilise [MENU]*Paramètres > Bibliothèque > Actualiser la bibliothèque*.\n\nUn problème ? [MENU]*Paramètres > Infos > Avis* propose maintenant Signaler un bug sur GitHub, et *Exporter les journaux*, qui enregistre les journaux de l’app et les caractéristiques de ton PC dans un zip, dans Téléchargements. Joins-le à ton signalement : il montre ce qui s’est passé sur ton appareil."
     },
     "id": {
       "What's new": "Yang baru",
-      "Game music, menu themes, Epic game detection fix": "Musik game, tema menu, perbaikan deteksi game Epic",
+      "Menu themes, game music, Epic game detection fix": "Tema menu, musik game, perbaikan deteksi game Epic",
       "New: *Game music* (Supporter Pack): pick a music folder and each game plays its own soundtrack while it is focused. Settings > General > Game music.": "Baru: *Musik game* (Supporter Pack): pilih folder musik dan tiap game memutar soundtrack-nya sendiri saat disorot. Settings > Umum > Musik game.",
       "New: *Screensaver music*: when idle, music plays from a random game that has a track, along with its artwork. Track length can be the whole track, 60 or 30 seconds.": "Baru: *Musik screensaver*: saat idle, musik diputar dari game acak yang punya lagu, lengkap dengan artwork-nya. Durasinya bisa lagu utuh, 60 atau 30 detik.",
       "New: *Carbon* menu theme, with flat, full-screen menus. Settings > Visuals > Menu theme.": "Baru: tema menu *Carbon*, dengan menu datar layar penuh. Settings > Tampilan > Tema menu.",
@@ -64,8 +78,12 @@
       "Fixed Installed flashing for a moment when switching catalogs.": "Perbaikan: Installed muncul sekilas saat pindah katalog.",
       "Fixed the artwork shaking when the launch popup closes.": "Perbaikan: artwork goyang saat launch popup ditutup.",
       "Several other bug fixes, performance improvements, and UI polish.": "Berbagai perbaikan bug, peningkatan performa, dan penyempurnaan UI lainnya.",
+      "Carbon menu theme": "Tema menu Carbon",
+      "*Carbon* gives the menus a new look: flat, full-screen pages for Settings and the game menu, with a side panel that shows where you are and what each button does.\n\nThe launch popup, the pickers and the notifications follow the same style. Your grid theme stays as it is.\n\nSwitch it in [MENU]*Settings > Visuals > Menu theme*. Default brings the old look back.": "*Carbon* memberi menu tampilan baru: halaman datar layar penuh untuk Pengaturan dan menu game, dengan panel samping yang menunjukkan posisimu dan fungsi tiap tombol.\n\nLaunch popup, picker, dan notifikasi ikut gaya yang sama. Tema grid kamu tidak berubah.\n\nGanti di [MENU]*Pengaturan > Tampilan > Tema menu*. Default mengembalikan tampilan lama.",
       "Game music": "Musik game",
-      "Each game can play its own soundtrack while it is focused. More about this version is coming soon.": "Tiap game bisa memutar soundtrack-nya sendiri saat disorot. Info lengkap versi ini menyusul."
+      "*Game music* (Supporter Pack). Each game plays its own soundtrack while it is focused. Shift matches files and folders by the game's title, like \"Hades.mp3\" or an \"Elden Ring\" folder. To pick a file yourself, open the game menu, then Edit properties > Music.\n\n*Screensaver music* takes over when Shift is idle: music from random games in your library, with their artwork. Each one plays for 30 seconds, 60 seconds or the whole track.\n\nSet both up in [MENU]*Settings > General > Game music folder*.": "*Musik game* (Supporter Pack). Tiap game memutar soundtrack-nya sendiri saat disorot. Shift mencocokkan file dan folder dari judul game, misalnya \"Hades.mp3\" atau folder \"Elden Ring\". Mau pilih file sendiri? Buka menu game, lalu Edit properti > Musik.\n\n*Musik screensaver* mengambil alih saat Shift idle: musik dari game acak di library kamu, lengkap dengan artwork-nya. Tiap game diputar 30 detik, 60 detik, atau sampai habis.\n\nAtur keduanya di [MENU]*Pengaturan > Umum > Folder musik game*.",
+      "Library refresh and feedback": "Refresh library dan feedback",
+      "Games you install or remove while Shift is open now show up on their own, including those from the new *Epic Games Launcher*. To check right away, use [MENU]*Settings > Library > Refresh library*.\n\nSomething broken? [MENU]*Settings > Info > Feedback* now has Report a bug on GitHub, and *Export Logs*, which saves the app logs and your PC's specs as one zip in Downloads. Attach it to your report: it shows what happened on your device.": "Game yang dipasang atau dihapus selagi Shift terbuka sekarang muncul sendiri, termasuk dari *Epic Games Launcher* yang baru. Mau langsung cek? Pakai [MENU]*Pengaturan > Library > Segarkan library*.\n\nAda yang rusak? [MENU]*Pengaturan > Info > Feedback* sekarang punya Laporkan bug di GitHub, dan *Export Logs* yang menyimpan log app dan spek PC kamu jadi satu zip di Downloads. Lampirkan di laporanmu: isinya menunjukkan apa yang terjadi di perangkatmu."
     }
   }
 }
